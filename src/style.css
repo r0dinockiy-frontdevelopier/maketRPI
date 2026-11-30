@@ -117,15 +117,15 @@ h1 {
 }
 .art-frame {
   aspect-ratio: 396 / 328;
-  padding: 8.3% 9.3% 20%;
+  position: relative;
   background: #fff;
   border: 1px solid #ece5e7;
   border-radius: 42px;
   box-shadow: 0 2px 2px #0005;
 }
 .art-panel {
-  position: relative;
-  height: 100%;
+  position: absolute;
+  inset: 10% 10.5% 25% 9.3%;
   background: #9e4564;
   border-radius: 26px;
   box-shadow: 0 3px 3px #0004;
@@ -239,3 +239,9 @@ footer {
     padding-top: 16px;
   }
 }
+
+/* Масштабируем композицию целиком относительно исходного макета шириной 1000 px. */
+@media (min-width: 1200px) { .page { zoom: 1.2; } }
+@media (min-width: 1400px) { .page { zoom: 1.4; } }
+@media (min-width: 1600px) { .page { zoom: 1.6; } }
+@media (min-width: 1800px) { .page { zoom: 1.8; } }
